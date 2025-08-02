@@ -1,0 +1,24 @@
+h3{
+    margin-right: 200px;
+    color: aliceblue;
+    align-items: center;
+}
+nav{
+    position: static;
+    display: flex;
+    background-color: rgb(190, 89, 64);
+    justify-content: end;
+    font-size: 25px;
+    gap: 10
+    px;
+   
+}
+a{
+    justify-items: center;
+    color: aliceblue;
+    margin-right: 100px;
+    text-decoration: none;
+}
+img{
+    margin-right: 110px;
+}
